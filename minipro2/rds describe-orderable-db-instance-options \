@@ -1,0 +1,51 @@
+----------------------------------------------
+|     DescribeOrderableDBInstanceOptions     |
++--------------------------+-----------------+
+|  [1m[34m5.7.mysql_aurora.2.11.1[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.11.2[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.11.3[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.11.4[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.11.5[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.11.6[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.12.0[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.12.1[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.12.2[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.12.3[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.12.4[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.12.5[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m5.7.mysql_aurora.2.12.6[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.0[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.0[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.1[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.1[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.2[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.2[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.3[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.3[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.4[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.4[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.5[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.5[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.6[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.6[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.7[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.10.7[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.11.1[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.11.1[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.12.0[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.12.0[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.13.0[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.13.0[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.14.0[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.14.0[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.14.1[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.0.mysql_aurora.3.14.1[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.4.mysql_aurora.8.4.7[0m  |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.4.mysql_aurora.8.4.7[0m  |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.4.mysql_aurora.8.4.8[0m  |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.4.mysql_aurora.8.4.8[0m  |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.4.mysql_aurora.8.4.10[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.4.mysql_aurora.8.4.10[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.4.mysql_aurora.8.4.12[0m |  [1m[34mdb.t4g.medium[0m  |
+|  [1m[34m8.4.mysql_aurora.8.4.12[0m |  [1m[34mdb.t4g.medium[0m  |
++--------------------------+-----------------+

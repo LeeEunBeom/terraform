@@ -2,15 +2,15 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <title>Mini Project 3</title>
+    <title>Mini Project 3 - CI/CD Success</title>
 
     <style>
         body {
-            background-color: #232f3e;
+            background-color: #0f172a;
             color: white;
             font-family: Arial, sans-serif;
             text-align: center;
-            padding-top: 120px;
+            padding-top: 100px;
         }
 
         h1 {
@@ -19,21 +19,44 @@
         }
 
         h2 {
-            font-size: 36px;
+            color: #22c55e;
+            font-size: 42px;
         }
 
         p {
-            color: #d1d5db;
+            color: #cbd5e1;
             font-size: 20px;
+        }
+
+        .success {
+            display: inline-block;
+            background-color: #166534;
+            color: white;
+            padding: 15px 35px;
+            border-radius: 8px;
+            font-size: 22px;
+            margin: 15px;
         }
     </style>
 </head>
 
 <body>
+
     <h1>AWS CI/CD Pipeline</h1>
-    <h2>WEB v1</h2>
+
+    <h2>WEB v2</h2>
+
+    <div class="success">
+        CI/CD Deployment Success
+    </div>
+
     <p>Mini Project 3</p>
-    <p>Terraform + Docker + Amazon ECS</p>
+
+    <p>GitHub → CodePipeline → CodeBuild → ECR → ECS</p>
+
+    <p>Infrastructure as Code : Terraform</p>
+
     <p>Developed by Lee Eun Beom</p>
+
 </body>
 </html>

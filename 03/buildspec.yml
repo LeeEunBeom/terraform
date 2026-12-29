@@ -1,0 +1,65 @@
+version: 0.2
+
+env:
+  shell: bash
+
+phases:
+  pre_build:
+    commands:
+      - |
+        set -euo pipefail
+
+        echo "Logging in to Amazon ECR..."
+
+        REGISTRY="${REPOSITORY_URI%%/*}"
+
+        IMAGE_TAG="${CODEBUILD_RESOLVED_SOURCE_VERSION:0:12}-${CODEBUILD_BUILD_NUMBER}"
+
+        aws ecr get-login-password --region "$AWS_DEFAULT_REGION" |
+          docker login --username AWS --password-stdin "$REGISTRY"
+
+  build:
+    commands:
+      - |
+        set -euo pipefail
+
+        echo "Building Docker Image..."
+
+        docker build --platform linux/amd64 \
+          -t "$REPOSITORY_URI:$IMAGE_TAG" ./03
+
+        echo "Testing Docker Container..."
+
+        docker run -d --name smoke \
+          -p 8080:80 "$REPOSITORY_URI:$IMAGE_TAG"
+
+        trap 'docker rm -f smoke >/dev/null 2>&1 || true' EXIT
+
+        curl --fail --retry 10 --retry-connrefused --retry-delay 1 \
+          http://localhost:8080/ | grep -q 'WEB'
+
+        docker rm -f smoke
+        trap - EXIT
+
+        echo "Docker Test Success"
+
+        docker push "$REPOSITORY_URI:$IMAGE_TAG"
+
+  post_build:
+    commands:
+      - |
+        set -euo pipefail
+
+        test "$CODEBUILD_BUILD_SUCCEEDING" = "1"
+
+        echo "Creating imagedefinitions.json..."
+
+        printf '[{"name":"%s","imageUri":"%s"}]' \
+          "$CONTAINER_NAME" "$REPOSITORY_URI:$IMAGE_TAG" \
+          > imagedefinitions.json
+
+        cat imagedefinitions.json
+
+artifacts:
+  files:
+    - imagedefinitions.json
